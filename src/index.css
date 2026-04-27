@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+@theme {
+  --primary-color:  #C72994;
+}
+
+@layer components{
+  .container{
+    @apply px-8 py-2 font-semibold rounded-full bg-gray-400 flex items-center gap-3 text-xl;
+  };
+  .section{
+    @apply px-5
+  }
+}
