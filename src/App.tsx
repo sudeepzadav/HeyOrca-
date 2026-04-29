@@ -1,4 +1,4 @@
-import { Banner, Chatbox, Footer, Hero, Navbar, SignUp, Users } from "./Components"
+import { Banner, Banner2, Chatbox, Footer, Hero, Navbar, Newsletter, Users } from "./Components"
 
 const App = () => {
   return (
@@ -7,7 +7,8 @@ const App = () => {
       <Hero />
       <Users />
       <Banner />
-      <SignUp />
+      <Banner2 />
+      <Newsletter />
       <Footer />
       <Chatbox />
     </div>
